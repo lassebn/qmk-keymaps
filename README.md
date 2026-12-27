@@ -28,3 +28,9 @@ The `Rakefile` manages the QMK firmware source code:
     rake qmk:install  # Install QMK dependencies
     rake qmk:update   # Update QMK firmware
     rake uninstall    # Remove symlinks from QMK source tree
+
+## Wireless Voyager
+
+The [Wireless Voyager layout](wireless_voyager/README.md) is based on the
+Atreus layout and uses ZSA's QMK fork. It has separate build instructions; the
+legacy Rakefile and QMK submodule are unchanged.
