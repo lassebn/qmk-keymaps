@@ -18,11 +18,11 @@ BASE
 Ctrl  Q    W    E    R    T           Y    U    I    O    P    Ctrl
 Cmd   A    S    D    F    G           H    J    K    L    ;    Cmd
 Shift Z    X    C    V    B           N    M    ,    .    /    Shift
-Esc*  --   --   --   --   --          --   --   -    '    --   Enter
+Esc*  --   --   --   --   --          --   --   -    '    --   Enter*
 
                   Bksp/NAV  Tab/NUM  Space/FN  Enter/DK
 
-* Esc/Option
+* Esc/Option and Enter/Option
 
 NAV (hold Backspace thumb)
 ..  ..  2/3 L   2/3 C  2/3 R   Next display   PgUp  Cmd+Left  Up    Cmd+Right  Del ..
@@ -74,7 +74,7 @@ layer. The theme avoids relying on red against green.
 | Keys | Color |
 |---|---|
 | Cmd, Bluetooth menu | `#0040ff` |
-| Enter/DK thumb, DK keys, Esc/Option, Reset, KB Off | `#ff6a00` |
+| Enter/DK thumb, DK keys, Esc/Option, Enter/Option, Reset, KB Off | `#ff6a00` |
 | Ctrl, Shift, lighting controls | `#404040` |
 | Backspace/NAV thumb, NAV keys | `#00a0ff` |
 | Rectangle keys on NAV | `#004066` |
