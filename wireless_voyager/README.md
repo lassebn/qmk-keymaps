@@ -39,8 +39,8 @@ NUM (hold Tab thumb)
 FN (hold Space thumb)
 KB Off  ..  F9  F10  F11  F12    ..     Vol-    Mute    Vol+   ..      Reset
 ..      ..  F5  F6   F7   F8     ..     Rewind  Play    FFwd   ..      ..
-..      ..  F1  F2   F3   F4     Red    Green   Blue    ..     ..      ..
-..      ..  ..  ..   ..   ..     LED+   LED-    Stop    Anim   Colors  Lights
+..      ..  F1  F2   F3   F4     ..     ..      ..      ..     ..      ..
+..      ..  ..  ..   ..   ..     LED+   LED-    ..      ..     ..      Lights
 
                   ..  Bluetooth menu  ..  ..
 
@@ -62,8 +62,7 @@ DK (hold Enter thumb)
   shortcuts (not the Spectacle set): two thirds, thirds, halves, maximize, and
   next/previous display.
 - Reset enters the bootloader for flashing. KB Off powers the keyboard off.
-- On FN, Red/Green/Blue set the LED color, Stop and Anim stop and switch the
-  animation, Colors toggles the theme below, and Lights toggles the lighting.
+- On FN, LED+ and LED- change the brightness and Lights toggles the lighting.
 - The tapping term is 250 ms with permissive hold on.
 
 ## Colors
