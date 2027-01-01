@@ -18,24 +18,24 @@ BASE
 Ctrl  Q    W    E    R    T           Y    U    I    O    P    Ctrl
 Cmd   A    S    D    F    G           H    J    K    L    ;    Cmd
 Shift Z    X    C    V    B           N    M    ,    .    /    Shift
-Esc   --   --   --   --   Bksp        =    --   -    '    --   Enter
+Esc   --   --   --   --   Bksp        --   --   -    '    --   Enter
 
                   Esc/NAV  Tab/NUM  Space/FN  Enter/Option
 
 NAV (hold Esc thumb)
-..  ..  ..  ..  ..  ..   PgUp  Cmd+Left  Up    Cmd+Right  ..  ..
+..  ..  ..  ..  ..  ..   PgUp  Cmd+Left  Up    Cmd+Right  Del ..
 ..  ..  ..  ..  ..  ..   PgDn  Left      Down  Right      ..  ..
 ..  ..  ..  ..  ..  ..   ..    ..        ..    ..         ..  ..
 ..  ..  ..  ..  ..  ..   ..    ..        ..    ..         ..  ..
 
 NUM (hold Tab thumb)
-..  ..  @  {  }  &       /  7  8  9  ..  ..
-..  ..  $  (  )  ~       |  4  5  6  .   ..
-..  ..  ^  [  ]  `       \  1  2  3  0   ..
-..  ..  .. .. .. ..      .. 0  .  =  ..  ..
+..  !   @  {  }  &       /  7  8  9  =   ..
+..  #   $  (  )  ~       |  4  5  6  .   ..
+..  %   ^  [  ]  `       \  1  2  3  0   ..
+..  ..  .. .. .. ..      :  ,  -  *  ..  ..
 
 FN (hold Space thumb)
-KB Off  ..  F9  F10  F11  F12    ..     Vol-    ..      Vol+   ..      Reset
+KB Off  ..  F9  F10  F11  F12    ..     Vol-    Mute    Vol+   ..      Reset
 ..      ..  F5  F6   F7   F8     ..     Rewind  Play    FFwd   ..      ..
 ..      ..  F1  F2   F3   F4     Red    Green   Blue    ..     ..      ..
 ..      ..  ..  ..   ..   ..     LED+   LED-    Stop    Anim   Colors  Lights
