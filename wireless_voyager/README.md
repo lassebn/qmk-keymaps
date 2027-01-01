@@ -18,15 +18,17 @@ BASE
 Ctrl  Q    W    E    R    T           Y    U    I    O    P    Ctrl
 Cmd   A    S    D    F    G           H    J    K    L    ;    Cmd
 Shift Z    X    C    V    B           N    M    ,    .    /    Shift
-Esc   --   --   --   --   Bksp        --   --   -    '    --   Enter
+Esc*  --   --   --   --   --          --   --   -    '    --   Enter
 
-                  Esc/NAV  Tab/NUM  Space/FN  Enter/Option
+                  Bksp/NAV  Tab/NUM  Space/FN  Enter/DK
 
-NAV (hold Esc thumb)
-..  ..  ..  ..  ..  ..   PgUp  Cmd+Left  Up    Cmd+Right  Del ..
-..  ..  ..  ..  ..  ..   PgDn  Left      Down  Right      ..  ..
-..  ..  ..  ..  ..  ..   ..    ..        ..    ..         ..  ..
-..  ..  ..  ..  ..  ..   ..    ..        ..    ..         ..  ..
+* Esc/Option
+
+NAV (hold Backspace thumb)
+..  ..  2/3 L   2/3 C  2/3 R   Next display   PgUp  Cmd+Left  Up    Cmd+Right  Del ..
+..  ..  1/3 L   1/3 C  1/3 R   Prev display   PgDn  Left      Down  Right      ..  ..
+..  ..  Half L  Max    Half R  ..             ..    Opt+Left  ..    Opt+Right  ..  ..
+..  ..  ..      ..     ..      ..             ..    ..        ..    ..         ..  ..
 
 NUM (hold Tab thumb)
 ..  !   @  {  }  &       /  7  8  9  =   ..
@@ -41,11 +43,24 @@ KB Off  ..  F9  F10  F11  F12    ..     Vol-    Mute    Vol+   ..      Reset
 ..      ..  ..  ..   ..   ..     LED+   LED-    Stop    Anim   Colors  Lights
 
                   ..  Bluetooth menu  ..  ..
+
+DK (hold Enter thumb)
+..  ..  ..  æ   ..  ..       ..  ..  ..  ø   ..  å
+..  å   ..  ..  ..  ..       ..  ..  ..  ..  æ   ø
+..  ..  ..  ..  ..  ..       ..  ..  ..  ..  ..  ..
+..  ..  ..  ..  ..  ..       ..  ..  ..  ..  ..  ..
+
+                  Opt+Bksp  ..  ..  ..
 ```
 
 - Both Shift keys together toggle Caps Lock.
-- Holding the Enter thumb gives Option, for æ (`'`), ø (`o`) and å (`a`) on the
-  macOS ABC layout.
+- DK has æ, ø and å in their Danish positions and on E, O and A. The keys send
+  Option+`'`, Option+O and Option+A, so they need the macOS ABC layout.
+  Option+Backspace deletes a word.
+- The left hand on NAV moves windows with
+  [Rectangle](https://github.com/rxhanson/Rectangle), using its own default
+  shortcuts (not the Spectacle set): two thirds, thirds, halves, maximize, and
+  next/previous display.
 - Reset enters the bootloader for flashing. KB Off powers the keyboard off.
 - On FN, Red/Green/Blue set the LED color, Stop and Anim stop and switch the
   animation, Colors toggles the theme below, and Lights toggles the lighting.
@@ -59,9 +74,10 @@ layer. The theme avoids relying on red against green.
 | Keys | Color |
 |---|---|
 | Cmd, Bluetooth menu | `#0040ff` |
-| Enter/Option thumb, Reset, KB Off | `#ff6a00` |
+| Enter/DK thumb, DK keys, Esc/Option, Reset, KB Off | `#ff6a00` |
 | Ctrl, Shift, lighting controls | `#404040` |
-| Esc/NAV thumb, NAV keys | `#00a0ff` |
+| Backspace/NAV thumb, NAV keys | `#00a0ff` |
+| Rectangle keys on NAV | `#004066` |
 | Tab/NUM thumb, digits | `#ffd000` |
 | NUM symbols | `#665300` |
 | Space/FN thumb, F-keys, media | `#ffffff` |
